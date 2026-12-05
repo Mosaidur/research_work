@@ -1,4 +1,4 @@
-# Implementation Plan
+﻿# Implementation Plan
 
 ## 1. Dataset (raw): EPB Country-Wise Export Goods
 Location: `data/raw/` (copied from `04_Country_Wise_Export_Goods`).
@@ -58,7 +58,7 @@ Location: `data/raw/` (copied from `04_Country_Wise_Export_Goods`).
 ## 7. Milestones
 1. Install Python, profile all files. 2. Build parser and long table. 3. Validate/de-cumulate. 4. Baselines. 5. ML/DL models. 6. Writing, using paper notes in `papers/`.
 
-## 8. Literature-based findings (58 papers, see papers/INDEX.md)
+## 8. Literature-based findings (70 papers, see papers/INDEX.md)
 **Confidence note:** most papers were read at abstract level only; quartiles are unverified. Treat this as a first synthesis to confirm by full-text reading.
 
 - Only one Bangladesh-specific ML/DL export forecast was found (Akhter et al., Heliyon 2024: NARDL + Prophet/LSTM on *total* exports). Other Bangladesh export work is statistical (ARIMA/ETS, SARIMA, VECM/ARDL, gravity) or descriptive, mostly on RMG or aggregates.
