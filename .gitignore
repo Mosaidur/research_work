@@ -1,0 +1,7 @@
+
+# Paper 3: large or third-party data and local environment (not pushed)
+.venv_paper3/
+data/raw/2022-2023/
+Research_Papers/Paper_3_Predictive_Analytics_High_Growth_Export_Products_Bangladesh/data/raw_data/
+Research_Papers/Paper_3_Predictive_Analytics_High_Growth_Export_Products_Bangladesh/data/upload_package/
+__pycache__/

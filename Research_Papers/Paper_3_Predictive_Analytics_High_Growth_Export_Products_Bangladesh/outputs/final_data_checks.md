@@ -1,0 +1,14 @@
+# Data checks completed on 2026-12-10 (FY2022-23 total, references)
+
+## FY2022-23 export total
+
+Parsed from the supplied workbook: US$46.43 bn (HS-2 and HS-8 agree). Published figures found by web search: the EPB first announced about US$55.55-55.56 bn for FY2022-23 (Daily Star, Dhaka Tribune, UNB; RMG US$46.99 bn). Press reports (Financial Express, Prothom Alo) then describe a discrepancy between EPB and Bangladesh Bank data and an EPB revision that lowered the earnings of two fiscal years (FY2022-23 and FY2023-24) by about US$20 bn in total. The parsed FY2022-23 (46.43) and FY2023-24 (44.47) totals are consistent with such a revision (about US$9 bn and US$11 bn below the first announcements), while FY2011-12 to FY2021-22 (e.g. FY2021-22 52.08) and FY2024-25 match the figures first reported.
+
+Conclusion: the files appear to contain revised values for FY2022-23 and FY2023-24 and unrevised values for earlier years. This is a level break between FY2021-22 and FY2022-23 that is not real growth. The revised series was not verified against an official EPB release (not found online); this must be stated as a limitation, and the author should obtain the EPB statement of the revision.
+
+Impact check (partial, from stored per-origin lifts; not a formal test). Labels whose end year is FY2022-23 or later belong to test origins 2020 to 2023. Mean lift in those origins vs the unaffected origins 2017 to 2019: CatBoost 1.19 vs 1.12; ridge 1.17 vs 1.14. The lift is not lower in the exposed origins. Rank-based lift within an origin is largely insensitive to a uniform level shift; a product-specific revision pattern could still add noise.
+
+## References (Crossref, 2026-12-10)
+
+Resolved and matching (title, first author, journal, volume, issue, pages, year): Hidalgo et al.; Hausmann et al. (issue year 2007, online 2006); Cadot et al.; Albora et al. (Sci. Rep. vol. 13); Fessina et al.; Che (IMF WP 20/175); Gnecco et al. (vol. 12); Akhter et al.; Ali et al.; Friedman; Breiman; Medeiros et al. (online 2019, vol. 39 2021); Mullainathan and Spiess; Bergmeir and Benitez; Ginting et al. (Crossref gives 2024 online, vol. 20 issue 1 pp. 57-75; the print year 2025 was kept, check); Eckert et al. (DOI 10.1016/j.ejor.2020.09.046; the earlier DOI in the project list was wrong); Micocci and Rungi (World Trade Review 22(5):584-607, DOI 10.1017/S1474745623000265); Chen and Guestrin (pp. 785-794); Razzaque et al. (ADB WPS240339-2, DOI 10.22617/wps240339-2); IMF DP/2024/006 (first author Delechat, DOI 10.5089/9798400240201.087). Not checked by DOI: Ke et al. (LightGBM, NIPS 2017), Prokhorenkova et al. (NeurIPS 2018), Tacchella et al. (arXiv 2103.06017); these are conference or preprint items without a Crossref record.
+Two press articles (Daily Star, Financial Express) were added as references 32 and 33 for the FY2022-23 revision; publication dates were not captured and must be added.

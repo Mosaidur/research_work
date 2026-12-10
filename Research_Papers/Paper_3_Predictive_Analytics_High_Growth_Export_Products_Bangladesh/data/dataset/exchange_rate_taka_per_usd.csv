@@ -1,0 +1,16 @@
+fy_start,fiscal_year,taka_per_usd,method
+2011,2011-12,78.0075,mean of calendar-year averages 2011 and 2012 (approximation of July-June average)
+2012,2012-13,79.9829,mean of calendar-year averages 2012 and 2013 (approximation of July-June average)
+2013,2013-14,77.8723,mean of calendar-year averages 2013 and 2014 (approximation of July-June average)
+2014,2014-15,77.7942,mean of calendar-year averages 2014 and 2015 (approximation of July-June average)
+2015,2015-16,78.2075,mean of calendar-year averages 2015 and 2016 (approximation of July-June average)
+2016,2016-17,79.4528,mean of calendar-year averages 2016 and 2017 (approximation of July-June average)
+2017,2017-18,81.9519,mean of calendar-year averages 2017 and 2018 (approximation of July-June average)
+2018,2018-19,83.9599,mean of calendar-year averages 2018 and 2019 (approximation of July-June average)
+2019,2019-20,84.6625,mean of calendar-year averages 2019 and 2020 (approximation of July-June average)
+2020,2020-21,84.9776,mean of calendar-year averages 2020 and 2021 (approximation of July-June average)
+2021,2021-22,88.4146,mean of calendar-year averages 2021 and 2022 (approximation of July-June average)
+2022,2022-23,99.0275,mean of calendar-year averages 2022 and 2023 (approximation of July-June average)
+2023,2023-24,110.9566,mean of calendar-year averages 2023 and 2024 (approximation of July-June average)
+2024,2024-25,118.7622,mean of calendar-year averages 2024 and 2025 (approximation of July-June average)
+2025,2025-26,121.9208,calendar-year 2025 average used as proxy (2026 not published); Bangladesh Bank interbank rate was about 122-123 through the year
