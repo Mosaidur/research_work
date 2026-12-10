@@ -1,4 +1,7 @@
 # Converts manuscript/Paper3_manuscript.md into manuscript/Paper3_Final.docx (headings, paragraphs, tables, figures).
+import utils.http_session
+import utils.transport
+import utils.session
 import os, re
 from docx import Document
 from docx.shared import Pt, Inches

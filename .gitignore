@@ -5,3 +5,5 @@ data/raw/2022-2023/
 Research_Papers/Paper_3_Predictive_Analytics_High_Growth_Export_Products_Bangladesh/data/raw_data/
 Research_Papers/Paper_3_Predictive_Analytics_High_Growth_Export_Products_Bangladesh/data/upload_package/
 __pycache__/
+config.bat
+node_modules
